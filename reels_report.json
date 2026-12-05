@@ -12,6 +12,12 @@
   "skip https://www.instagram.com/reel/Df0Dnj0RQcZ/ -> @vkusmorey51",
   "chat @vkusmorey51 not accessible: Bad Request: member list is inaccessible",
   "skip https://www.instagram.com/reel/Dfxvor8xYXi/ -> @vkusmorey51",
-  "FATAL ConnectionError(ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))"
+  "chat @vkusmorey51 not accessible: Bad Request: member list is inaccessible",
+  "skip https://www.instagram.com/reel/DfxcubsRhHZ/ -> @vkusmorey51",
+  "chat @vkusmorey51 not accessible: Bad Request: member list is inaccessible",
+  "skip https://www.instagram.com/reel/DfvDT0oxpQ7/ -> @vkusmorey51",
+  "chat @vkusmorey51 not accessible: Bad Request: member list is inaccessible",
+  "skip https://www.instagram.com/reel/Dfp81qoRN3F/ -> @vkusmorey51",
+  "no accessible chat, nothing published"
  ]
 }
