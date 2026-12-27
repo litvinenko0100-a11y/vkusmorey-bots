@@ -1,13 +1,5 @@
 {
  "log": [
-  "delete-check 62 {\"ok\": false, \"error_code\": 400, \"description\": \"Bad Request: message to delete not found\"}",
-  "pending 8",
-  "chat @vkusmorey51 not accessible: Bad Request: chat not found",
-  "skip https://www.instagram.com/reel/Df2tXDuIh4X/ -> @vkusmorey51",
-  "chat @vkusmorey51 not accessible: Bad Request: chat not found",
-  "skip https://www.instagram.com/reel/Df2ssCyIpqd/ -> @vkusmorey51",
-  "chat @vkusmorey51 not accessible: Bad Request: chat not found",
-  "skip https://www.instagram.com/reel/Df2sOQYoYHW/ -> @vkusmorey51",
-  "FATAL ConnectionError(ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))"
+  "queue fetch failed 503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/litvinenko0100-a11y/vkusmorey-bots/main/reels.json"
  ]
 }
